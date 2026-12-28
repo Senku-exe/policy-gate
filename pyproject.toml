@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policy-gate"
+version = "0.1.0"
+description = "Deterministic CI governance and GitHub Actions security policy gate with CODEOWNERS, SPDX, and least-privilege scoring."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+authors = [{name = "Subrat Sahu", email = "subratsahu195@gmail.com"}]
+keywords = ["github-actions", "security", "policy", "codeowners", "ci", "governance", "sarif", "zero-dependency"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://senku-exe.github.io/#policy-gate"
+Repository = "https://github.com/Senku-exe/policy-gate"
+Issues = "https://github.com/Senku-exe/policy-gate/issues"
+
+[project.scripts]
+policy-gate = "policy_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
